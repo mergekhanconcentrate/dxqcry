@@ -1,0 +1,6 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+plotly>=5.1.0
+requests>=2.26.0
+future>=0.18.2
+websocket-client==1.1.0
+pybit>=5.8.0

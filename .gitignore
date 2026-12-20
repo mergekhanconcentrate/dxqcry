@@ -1,0 +1,17 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+*.pyc
+dist/
+*.egg-info/
+env
+venv/
+.idea/
+history/
+results/
+logs/
+openPositions/
+dashboard.json
+positionHistory/
+*.tpl.js
+volubaFE/*.json
+volubaFE/data/
+exports/
